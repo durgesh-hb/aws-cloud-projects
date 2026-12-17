@@ -4,6 +4,9 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 
 ## Architecture
 
+## Architecture
+
+![AWS Event-Driven Image Processing Architecture](./screenshots/architecture.png)
 
 ## AWS Services & Technologies
 
@@ -82,6 +85,8 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 - Implemented Java ImageIO source subsampling before image resizing.
 - Used Thumbnailator to resize the decoded image.
 
+<img src="screenshots/outofspace.png" width="75%" alt="error">
+
 ### 2. Large Image Dimensions
 
 **Problem:** An image measuring 10,939 × 9,891 pixels exceeded the initial 100-million-pixel safety limit.
@@ -90,6 +95,9 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 
 - Increased the configured pixel limit to 150 million pixels.
 - Retained source subsampling to reduce memory consumption.
+
+<img src="screenshots/dimensionError.png" width="75%" alt="error">
+
 
 ### 3. Email Attachments
 
@@ -114,19 +122,17 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 
 ### 1. S3 Bucket Structure
 
-![S3 Bucket Structure](screenshots/s3-bucket-structure.png)
+<img src="screenshots/s3.png" width="75%" alt="error">
 
 ### 2. Original Uploaded Images
 
-![Original Uploaded Images](screenshots/original-images.png)
+<img src="screenshots/outofspace.png" width="75%" alt="error">
 
 ### 3. Resized Images
 
-![Resized Images](screenshots/resized-images.png)
 
 ### 4. Lambda Configuration
 
-![Lambda Configuration](screenshots/lambda-configuration.png)
 
 ### 5. IAM Permissions
 
