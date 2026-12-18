@@ -195,4 +195,4 @@ Successfully deployed a web application using an Application Load Balancer and A
 
 **Durgesh Gowda HB**
 
-[GitHub](https://github.com/DurgeshGowda-HB)
+[GitHub](https://github.com/durgesh-hb)
