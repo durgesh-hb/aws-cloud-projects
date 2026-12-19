@@ -85,7 +85,7 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 - Implemented Java ImageIO source subsampling before image resizing.
 - Used Thumbnailator to resize the decoded image.
 
-<img src="screenshots/outofspace.png" width="75%" alt="error">
+<img src="screenshots/outofspace.png" width="85%" alt="error">
 
 ### 2. Large Image Dimensions
 
@@ -96,7 +96,7 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 - Increased the configured pixel limit to 150 million pixels.
 - Retained source subsampling to reduce memory consumption.
 
-<img src="screenshots/dimensionError.png" width="75%" alt="error">
+<img src="screenshots/dimensionError.png" width="85%" alt="error">
 
 
 ### 3. Email Attachments
@@ -122,31 +122,36 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 
 ### 1. S3 Bucket Structure
 
-<img src="screenshots/s3.png" width="75%" alt="error">
+<img src="screenshots/s3.png" width="85%" alt="error">
 
 ### 2. Original Uploaded Images
 
-<img src="screenshots/outofspace.png" width="75%" alt="error">
+<img src="screenshots/uplods_two_files.png" width="85%" alt="error">
 
 ### 3. Resized Images
 
+<img src="screenshots/test2.png" width="85%" alt="error">
 
 ### 4. Lambda Configuration
 
+<img src="screenshots/lambda.png" width="85%" alt="error">
 
 ### 5. IAM Permissions
 
-![IAM Permissions](screenshots/iam-permissions.png)
+<img src="screenshots/3_permissions.png" width="85%" alt="error">
 
 ### 6. CloudWatch Execution Logs
 
-![CloudWatch Execution Logs](screenshots/cloudwatch-logs.png)
+<img src="screenshots/log.png" width="85%" alt="error">
 
 ### 7. Email with Resized Image Attachment
 
-![Email with Resized Image Attachment](screenshots/email-attachment.png)
+<img src="screenshots/mail_received.png" width="85%" alt="error">
 
-> **Note:** Replace the example screenshot filenames with your actual image filenames.
+### 8. Output
+
+<img src="screenshots/output.png" width="85%" alt="error">
+
 
 ## Key Learnings
 
