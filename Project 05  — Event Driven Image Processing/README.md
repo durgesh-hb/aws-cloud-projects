@@ -77,7 +77,9 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 
 ### 1. Java Heap Space Error
 
-**Problem:** Processing a large PNG image caused `java.lang.OutOfMemoryError: Java heap space`.
+**Problem:** Processing a large PNG image caused `java.lang.OutOfMemoryError: Java heap space`. 
+
+During testing with a large PNG image, the Lambda function encountered a Java heap space error while decoding and resizing the image.
 
 **Solution:**
 
