@@ -4,7 +4,7 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 
 ## Architecture
 
-## Architecture
+## Architecture pic
 
 ![AWS Event-Driven Image Processing Architecture](./screenshots/architecture.png)
 
@@ -164,7 +164,7 @@ During testing with a large PNG image, the Lambda function encountered a Java he
 - Sending email attachments using Amazon SES.
 - Debugging AWS applications using CloudWatch.
 
-## Future Improvements
+## Future Improvements 
 
 - Configure SPF, DKIM, and DMARC for better email deliverability.
 - Move Amazon SES out of sandbox for production email delivery.
