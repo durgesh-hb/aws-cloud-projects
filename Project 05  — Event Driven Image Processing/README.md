@@ -4,7 +4,7 @@ A serverless image processing application built using **AWS S3, AWS Lambda (Java
 
 ## Architecture
 
-## Architecture
+## Architecture photo
 
 ![AWS Event-Driven Image Processing Architecture](./screenshots/architecture.png)
 
